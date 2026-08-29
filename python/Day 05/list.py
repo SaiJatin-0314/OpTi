@@ -1,0 +1,15 @@
+courses = ['history','math','CS','It','EG']
+courses_2=['Python','Java']
+print(courses)
+print(len(courses))
+courses.extend(courses_2)
+print(courses[-1])
+print(courses[1:3])
+courses.append('Art')
+courses.insert(0,'AP')
+print(courses[:3])
+courses.remove('math')
+print(courses[2:])
+pop=courses.pop()
+print(pop)
+print(courses[::-1])
